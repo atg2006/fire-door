@@ -1,0 +1,9 @@
+{
+  "name": "fire-door-ink",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs && node alignment.cjs"
+  }
+}

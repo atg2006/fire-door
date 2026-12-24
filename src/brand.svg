@@ -1,0 +1,8 @@
+<svg class="brand" viewBox="0 0 328 144" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="打炮" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M36 124 Q155 105 283 112 L276 123 Q159 117 40 135Z" stroke="#ffdf68" stroke-width="6" fill="#ffdf68"/>
+ <g transform="translate(39 5) skewX(-5)" stroke-width="9">
+   <path d="M8 39 Q27 36 50 30 M34 10 Q37 45 33 94 Q32 111 16 94 M6 75 Q26 67 52 48 M63 23 Q90 18 119 19 M91 22 Q93 63 88 96 Q86 111 65 91"/>
+   <path d="M156 13 Q160 59 132 99 M136 36 L140 57 M175 27 L158 53 M151 68 Q163 75 172 89 M201 6 Q194 29 178 44 M196 21 Q218 18 235 19 Q236 48 228 67 Q226 72 217 64 M184 43 L211 39 208 58 185 60 M184 42 Q180 87 186 94 Q193 102 234 97 Q245 96 243 79"/>
+ </g>
+ <path d="M12 42 l11 6 M20 22 l12 12 M296 28 l11 -14 M304 42 l18 -5 M300 57 l10 5 M66 135 Q139 121 209 126" stroke-width="4.2"/>
+</svg>
